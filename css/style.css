@@ -282,6 +282,22 @@ color:rgb(196, 199, 202)
     }
 }
 
+/* Reserve the hero's space before Owl Carousel loads, so the content below
+   does not jump down when the script runs (audit item 3, layout shift). */
+.header-carousel:not(.owl-loaded) {
+    display: block;
+}
+
+.header-carousel:not(.owl-loaded) .owl-carousel-item + .owl-carousel-item {
+    display: none;
+}
+
+.header-carousel .owl-carousel-item img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
 .header-carousel .owl-nav {
     position: absolute;
     top: 50%;
