@@ -664,3 +664,12 @@ color:rgb(196, 199, 202)
 .footer .copyright a {
     color: var(--light);
 }
+
+/*** Responsive images: never wider than their container (stops sideways scrolling on phones) ***/
+img {
+    max-width: 100%;
+}
+
+img:not([height]) {
+    height: auto;
+}
