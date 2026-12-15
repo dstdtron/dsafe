@@ -86,6 +86,9 @@
     });
 
 
+    // Carousels: Owl Carousel is only loaded on pages that have one (Home)
+    if ($.fn.owlCarousel) {
+
     // Header carousel
     $(".header-carousel").owlCarousel({
         items: 1,
@@ -151,6 +154,8 @@
             }
         }
     });
+
+    }
     
 })(jQuery);
 
